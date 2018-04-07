@@ -8,8 +8,6 @@ Alternatively, configuration options can be read from an `abogado.json` file loc
 | `policy`     | `object`  | Policy for evaluating packages. Contains names of licenses and/or packages to allow/prohibit.                                   |
 | `verbose`    | `boolean` | Indicates if verbose logging should be written to the host. Includes additional details during the various steps of processing. |
 
-|
-
 ## `policy` Schema
 
 | Property |   Type   | Description                                                                                                               |
